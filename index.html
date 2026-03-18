@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+<style>
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+body {
+ font-family: Arial, sans-serif;
+ color: #fff;
+}
+/* NAVBAR */
+nav {
+ background-color: #0a1f44; /* Navy Blue */
+ position: fixed;
+ top: 0;
+ width: 100%;
+ z-index: 1000;
+}
+nav ul {
+ list-style-type: none;
+ display: flex;
+ justify-content: center;
+}
+nav ul li a {
+ display: block;
+ padding: 14px 20px;
+ color: white;
+ text-decoration: none;
+ font-weight: bold;
+}
+nav ul li a:hover {
+ background-color: #163d7a; /* lighter navy */
+}
+/* SECTIONS */
+section {
+ padding: 80px 20px;
+ min-height: 100vh;
+}
+#about { background-color: #102a5c; }
+#hobbies { background-color: #1a3c78; }
+#favorites { background-color: #244f94; }
+#contact { background-color: #2e63b0; }
+/* SMOOTH SCROLL */
+html {
+ scroll-behavior: smooth;
+}
+/* IMAGE */
+#about img {
+ width: 150px;
+ border-radius: 50%;
+ display: block;
+ margin: 10px 0;
+ border: 3px solid white;
+}
+/* FOOTER */
+footer {
+ background-color: #0a1f44;
+ text-align: center;
+ padding: 10px;
+}
+</style>
+</head>
+<body>
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#hobbies">Hobbies</a></li>
+<li><a href="#favorites">Websites</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<section id="about">
+<h2>About Me</h2>
+<img src="https://hips.hearstapps.com/hmg-prod/images/ny-5-2-clean-1656446800.jpg" alt="profile">
+<p>Hi! I'm Adrian S. Sumabat, 20 yrs old currently studying Information Technology at National University.</p>
+</section>
+<section id="hobbies">
+<h2>My Hobbies</h2>
+<ul>
+<li>Playing guitar</li>
+<li>Watching movies/series</li>
+<li>Listening to music</li>
+</ul>
+</section>
+<section id="favorites">
+<h2>Favorite Websites</h2>
+<ol>
+<li><a href="https://www.google.com" target="_blank" style="color:white;">Google</a></li>
+<li><a href="https://www.youtube.com" target="_blank" style="color:white;">YouTube</a></li>
+<li><a href="https://www.github.com" target="_blank" style="color:white;">GitHub</a></li>
+</ol>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: adriansumabat@gmail.com</p>
+</section>
+<footer>
+<p>&copy; 2026</p>
+</footer>
+</body>
+</html>
